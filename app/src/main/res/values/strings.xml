@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Simple Camera App</string>
+    <string name="open_camera">📷 Open Camera</string>
+    <string name="captured_image_desc">Captured photo preview</string>
+</resources>
